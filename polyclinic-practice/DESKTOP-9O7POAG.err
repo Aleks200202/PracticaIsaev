@@ -1,0 +1,14 @@
+2026-06-07T11:19:00.680454Z 0 [System] [MY-010116] [Server] C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqld.exe (mysqld 8.0.46) starting as process 14656
+2026-06-07T11:19:00.738250Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-06-07T11:19:05.013116Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-06-07T11:19:07.165945Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2026-06-07T11:19:07.167257Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2026-06-07T11:19:07.661859Z 0 [System] [MY-010931] [Server] C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqld.exe: ready for connections. Version: '8.0.46'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2026-06-07T11:19:07.662136Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2026-06-07T12:44:46.312543Z 0 [System] [MY-013105] [Server] C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqld.exe: Normal shutdown.
+2026-06-07T12:44:48.323880Z 0 [Warning] [MY-010909] [Server] C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqld.exe: Forcing close of thread 16  user: 'root'.
+2026-06-07T12:44:48.324747Z 0 [Warning] [MY-010909] [Server] C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqld.exe: Forcing close of thread 17  user: 'root'.
+2026-06-07T12:44:48.325517Z 0 [Warning] [MY-010909] [Server] C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqld.exe: Forcing close of thread 13  user: 'root'.
+2026-06-07T12:44:48.326197Z 0 [Warning] [MY-010909] [Server] C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqld.exe: Forcing close of thread 14  user: 'root'.
+2026-06-07T12:44:48.326855Z 0 [Warning] [MY-010909] [Server] C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqld.exe: Forcing close of thread 15  user: 'root'.
+2026-06-07T12:44:48.804505Z 0 [System] [MY-010910] [Server] C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqld.exe: Shutdown complete (mysqld 8.0.46)  MySQL Community Server - GPL.
